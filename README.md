@@ -4,8 +4,6 @@
 
 **The Living Draft** is a private, voice-first journal for your whole life, laid out like a notebook. Say (or type) a memory from any age, in any order. It keeps your exact words, turns them into a story you'll want to read later, works out roughly when it happened without inventing a date, notices who was there and what they meant to you, and files it in the right chapter of your life. Tell the same memory again and both tellings are kept side by side, with what changed laid out plainly.
 
-Built for **HackUMass XIV**.
-
 **Developed by Akanksha Bursu**
 
 ---
@@ -250,4 +248,4 @@ docs/          Architecture, evaluation results, apps, demo script
 
 ## Credits
 
-Developed by **Akanksha Bursu** for HackUMass XIV.
+Developed by **Akanksha Bursu** 
